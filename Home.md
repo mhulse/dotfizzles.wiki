@@ -1,1 +1,3 @@
-Welcome to the dotfizzles wiki!
+## [[Bash shell tips and tricks]]
+
+## [[Terminal tips and miscellany]]
