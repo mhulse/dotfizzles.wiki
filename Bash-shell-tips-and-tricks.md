@@ -100,6 +100,27 @@ If you're using `Terminal.app`, and tabs, and you are needing to organize tabs b
 
 ---
 
+### SSH `-t`:
+
+> **SSH -t**
+> Force pseudo-tty allocation. This can be used to execute arbitrary screen-based programs on a remote machine, which can be very useful, e.g. when implementing menu services.  Multiple -t options force tty allocation, even if ssh has no local tty.
+
+```bash
+# Create and edit text file on remote machine:
+ssh -t -i ~/.ssh/foo.pem user@www.server.com vi /tmp/myfile.txt
+# Run `top`:
+ssh -t -i ~/.ssh/foo.pem user@www.server.com top
+```
+
+Here's a bash alias used to restart Apache on a remote machine:
+
+```bash
+# Restart Apache (Unbuntu):
+restart-foo='ssh -i ~/.ssh/foo.pem user@www.server.com sudo service apache2 restart'
+```
+
+---
+
 ### Linkages:
 
 * [Quick tip for developers who use OS X](https://news.ycombinator.com/item?id=7051091)
