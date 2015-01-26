@@ -3,8 +3,10 @@
 Terminal slow at startup? Do [this](http://superuser.com/a/47781/201992):
 
 ```bash
-sudo rm -rf /private/var/log/asl/*.asl
+$ sudo rm -rf /private/var/log/asl/*.asl
 ```
+
+---
 
 ### [`.bash_profile` vs `.bashrc`](http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html):
 
