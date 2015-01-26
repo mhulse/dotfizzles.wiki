@@ -1,3 +1,11 @@
+### Speed up Terminal.app on startup
+
+Terminal slow at startup? Do [this](http://superuser.com/a/47781/201992):
+
+```bash
+sudo rm -rf /private/var/log/asl/*.asl
+```
+
 ### [`.bash_profile` vs `.bashrc`](http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html):
 
 > Most of the time you don't want to maintain two separate config files for login and non-login shells — when you set a `PATH`, you want it to apply to both. You can fix this by sourcing `.bashrc` from your `.bash_profile` file, then putting `PATH` and common settings in `.bashrc`.
