@@ -104,3 +104,12 @@ $ sudo bash
 ```
 
 ... then just drop "sudo" from those other commands.
+
+#### “Normalize” permissions on files/directories
+
+```bash
+$ find /home/user -type f -exec chmod 0664 {} \;
+$ find /home/user -type d -exec chmod 0775 {} \;
+```
+
+* [Need to fix file permissions in a user's home directory](http://serverfault.com/a/35089)
