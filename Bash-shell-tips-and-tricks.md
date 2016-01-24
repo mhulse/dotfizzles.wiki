@@ -1,3 +1,11 @@
+### Previous directory
+
+```bash
+$ cd -
+```
+
+This will let you change directory to your previous location in the file system. It’s and easy way switch back and forth between two directories.
+
 ### Speed up Terminal.app on startup
 
 Terminal slow at startup? Do [this](http://superuser.com/a/47781/201992):
