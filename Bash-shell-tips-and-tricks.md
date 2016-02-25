@@ -2,6 +2,7 @@
 
 ```bash
 $ cd -
+$ cd ~- # Eats the return value of the above.
 ```
 
 This will let you change directory to your previous location in the file system. It’s and easy way switch back and forth between two directories.
