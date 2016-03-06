@@ -3,3 +3,7 @@
 ## [[Terminal tips and miscellany]]
 
 ## [[Bash scripting tips]]
+
+## [[Terminal.app mods, tips and notes]]
+
+## [[Links]]
