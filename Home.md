@@ -1,3 +1,5 @@
+## [[Upgrade bash on OS X]]
+
 ## [[Bash shell tips and tricks]]
 
 ## [[Terminal tips and miscellany]]
