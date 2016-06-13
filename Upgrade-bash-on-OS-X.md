@@ -12,7 +12,7 @@ Good to know, in case you need to revert.
 $ brew install bash
 
 # Add the new shell to the list of legit shells:
-$ echo /usr/local/bin/bash >> /etc/shells
+$ sudo bash -c "echo /usr/local/bin/bash >> /private/etc/shells"
 
 # Alternatively, open /etc/shells and add it manually:
 $ atom /etc/shells
