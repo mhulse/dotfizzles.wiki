@@ -8,7 +8,7 @@ $ which bash
 Good to know, in case you need to revert.
 
 ```bash
-# Install Bash 4 using homebrew
+# Install Bash 4 using homebrew:
 $ brew install bash
 
 # Add the new shell to the list of legit shells:
