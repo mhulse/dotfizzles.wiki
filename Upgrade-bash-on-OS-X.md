@@ -15,7 +15,8 @@ $ brew install bash
 $ sudo bash -c "echo /usr/local/bin/bash >> /private/etc/shells"
 
 # Alternatively, open /etc/shells and add it manually:
-$ atom /etc/shells
+#$ atom /etc/shells
+#$ subl /etc/shells
 
 # Change the shell for the user:
 $ chsh -s /usr/local/bin/bash
