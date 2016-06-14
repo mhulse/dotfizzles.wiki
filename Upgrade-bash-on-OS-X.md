@@ -47,3 +47,4 @@ cd **/skins
 ### Links:
 
 * [Install Bash version 4 on MacOS X](https://gist.github.com/samnang/1759336)
+* [Bash 4 - a rough overview](http://wiki.bash-hackers.org/bash4)
