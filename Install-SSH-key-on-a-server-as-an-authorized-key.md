@@ -1,3 +1,5 @@
+This makes it so you don’t have to type in your password when connecting to server via SSH:
+
 ```bash
 $ ssh-copy-id user@11.1.11.111
 /usr/bin/ssh-copy-id: INFO: attempting to log in with the new key(s), to filter out any that are already installed
