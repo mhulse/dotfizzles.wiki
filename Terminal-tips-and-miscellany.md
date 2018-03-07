@@ -111,5 +111,3 @@ $ sudo bash
 $ find ./directory -type f -exec chmod 0664 {} \;
 $ find ./directory -type d -exec chmod 0755 {} \;
 ```
-
-* [Need to fix file permissions in a user's home directory](http://serverfault.com/a/35089)
