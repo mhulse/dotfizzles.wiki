@@ -71,14 +71,6 @@ $ cd ~- # Eats the return value of the above.
 
 This will let you change directory to your previous location in the file system. It’s and easy way switch back and forth between two directories.
 
-## Speed up macOS `Terminal.app` on startup
-
-Terminal slow at startup? Do [this](http://superuser.com/a/47781/201992):
-
-```bash
-$ sudo rm -rf /private/var/log/asl/*.asl
-```
-
 ## [`.bash_profile` vs `.bashrc`](http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html)
 
 > Most of the time you don't want to maintain two separate config files for login and non-login shells — when you set a `PATH`, you want it to apply to both. You can fix this by sourcing `.bashrc` from your `.bash_profile` file, then putting `PATH` and common settings in `.bashrc`.
@@ -164,14 +156,6 @@ Within same section, click on the <kbd>Window</kbd> button and adjust the opacit
 Here's a theme I like:
 
 * [Mac OS X Lion Terminal Theme: Peppermint](http://noahfrederick.com/blog/2011/lion-terminal-theme-peppermint/)
-
-## Naming tabs in OS X `Terminal.app`
-
-If you're using `Terminal.app`, and tabs, and you are needing to organize tabs by name:
-
-1. Go to tab that you want to name.
-1. <kbd>Command</kbd> `+` <kbd>i</kbd>.
-1. Under the "info" section, enter desired name in the "Tab Title" field.
 
 ## SSH `-t`
 
