@@ -284,3 +284,12 @@ $ find ./directory -type d -exec chmod 0755 {} \;
 
 * [Quick tip for developers who use OS X](https://news.ycombinator.com/item?id=7051091)
 * [barryclark / bashstrap](https://github.com/barryclark/bashstrap)
+* [gf3/dotfiles](https://github.com/gf3/dotfiles/tree/v1.0.0)
+* [Bashstrap](https://github.com/barryclark/bashstrap)
+* [jackbash](https://github.com/cep21/jackbash)
+* [Quora: What are some useful .bash_profile and .bashrc tips?](https://www.quora.com/What-are-some-useful-bash_profile-and-bashrc-tips)
+* [commandlinefu.com](http://www.commandlinefu.com/commands/browse)
+* [My Mac OSX Bash Profile](http://natelandau.com/my-mac-osx-bash_profile/)
+* [erwanjegouzo/dotfiles](https://github.com/erwanjegouzo/dotfiles)
+* [Mac OS X Lion Terminal Theme: Peppermint](http://noahfrederick.com/blog/2011/lion-terminal-theme-peppermint/)
+* [GitHub Cheat Sheet: Git Configurations](https://github.com/tiimgreen/github-cheat-sheet#git-configurations)
