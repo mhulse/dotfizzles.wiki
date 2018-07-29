@@ -50,15 +50,14 @@ fi
 
 ## Scope
 
-> ```bash
+```bash
 var="$(fdisk -l)"
 ```
 
-> The above variable is only available to the current shell. If it's an environment variable, you can export it to descendant shells:
+The above variable is only available to the current shell. If it's an environment variable, you can export it to descendant shells:
 
-> Code:
 ```
 export VAR="$(fdisk -l)"
 ```
 
-> – <https://forums.opensuse.org/showthread.php/390664-How-can-I-redirect-stdout-to-a-variable>
+See: [Thread: How can I redirect stdout to a variable](https://forums.opensuse.org/showthread.php/390664-How-can-I-redirect-stdout-to-a-variable)
