@@ -71,7 +71,7 @@ $ cd ~- # Eats the return value of the above.
 
 This will let you change directory to your previous location in the file system. It’s and easy way switch back and forth between two directories.
 
-## Speed up macOS Terminal.app on startup
+## Speed up macOS `Terminal.app` on startup
 
 Terminal slow at startup? Do [this](http://superuser.com/a/47781/201992):
 
@@ -164,8 +164,6 @@ Within same section, click on the <kbd>Window</kbd> button and adjust the opacit
 Here's a theme I like:
 
 * [Mac OS X Lion Terminal Theme: Peppermint](http://noahfrederick.com/blog/2011/lion-terminal-theme-peppermint/)
-
----
 
 ## Naming tabs in OS X `Terminal.app`
 
