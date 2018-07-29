@@ -4,7 +4,7 @@
 
 ## [[Terminal tips and miscellany]]
 
-## [[Bash and shell scripting tips]]
+## [[Bash and shell scripting tips and tricks]]
 
 ## [[Terminal.app mods, tips and notes]]
 
