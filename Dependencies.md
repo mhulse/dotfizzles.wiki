@@ -5,5 +5,5 @@
 Next, run:
 
 ```console
-brew install git bash-completion
+$ brew install git bash-completion
 ```
