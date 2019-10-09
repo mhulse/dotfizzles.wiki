@@ -1,8 +1,8 @@
-## Homebrew
+## Install Homebrew
 
-- **Website:** <https://brew.sh/>
+- [Installation instructions](https://brew.sh/)
 
-### Packages
+Next, run:
 
 ```console
 brew install git bash-completion
