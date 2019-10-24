@@ -1,9 +1,10 @@
 Coming soon!
 
-Once installed, modify `~/.gitconfig`:
+## Git
 
-```config
-[user]
-  name = Micky Hulse
-  email = mickyhulse@gmail.com
+Set your `name` and `email`:
+
+```console
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
 ```
