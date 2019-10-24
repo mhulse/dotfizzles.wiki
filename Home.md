@@ -1,4 +1,6 @@
-## [[Dependencies]]
+## [[Required dependencies]]
+
+## [[Optional dependencies]]
 
 ## [Upgrade bash on OS X](../../mhulse.github.io/wiki/Upgrade-bash-on-OS-X)
 
