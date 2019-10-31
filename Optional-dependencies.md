@@ -1,3 +1,7 @@
+## Bash 4.x
+
+[Upgrade bash on OS X](../../mhulse.github.io/wiki/Upgrade-bash-on-OS-X)
+
 ## Xcode
 
 Download Xcode from the [Mac App Store](https://apps.apple.com/us/app/xcode/id497799835); once installed, run:
