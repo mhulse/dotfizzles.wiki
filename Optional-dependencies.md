@@ -11,7 +11,7 @@ $ xcode-select --install
 
 ```console
 $ java --request
-# and click “More Info…” to visit the Java Developer Kit download website.
+# … and click “More Info…” to visit the Java Developer Kit download website.
 ```
 
 ## SDKMAN!
