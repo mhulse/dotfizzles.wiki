@@ -4,4 +4,6 @@
 
 ## [[Optional dependencies]]
 
+## [[Shell completion]]
+
 ## [[Highlights]]
