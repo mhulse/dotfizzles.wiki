@@ -2,6 +2,13 @@
 
 [Upgrade bash on OS X](../../mhulse.github.io/wiki/Upgrade-bash-on-OS-X)
 
+## Git LFS
+
+```console
+$ brew install git-lfs
+$ git lfs install
+```
+
 ## Xcode
 
 Download Xcode from the [Mac App Store](https://apps.apple.com/us/app/xcode/id497799835); once installed, run:
