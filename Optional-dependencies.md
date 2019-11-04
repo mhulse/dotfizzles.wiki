@@ -39,3 +39,15 @@ $ source "$HOME/.sdkman/bin/sdkman-init.sh"
 ```console
 $ brew install tree
 ```
+
+## npm
+
+```console
+npm config set init.author.name "<first-name last-name>"
+npm config set init.author.email "<email address>"
+npm config set init.author.url "<url>"
+# License of choice for default projects:
+npm config set init.license "MIT"
+# Initial version for new projects:
+npm config set init.version "0.0.1"
+```
