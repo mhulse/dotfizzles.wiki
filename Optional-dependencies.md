@@ -51,3 +51,9 @@ npm config set init.license "MIT"
 # Initial version for new projects:
 npm config set init.version "0.0.1"
 ```
+
+## espeak
+
+```console
+$ brew install espeak
+```
