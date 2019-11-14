@@ -1,5 +1,9 @@
 Coming soon!
 
+## OS X defaults
+
+To get `defaults write ...` working, restart your computer.
+
 ## Git
 
 Set your `name` and `email`:
