@@ -7,7 +7,7 @@
 From your home directory, run:
 
 ```console
-ln -s dotfizzles/src/.inputrc
+$ ln -s dotfizzles/src/.inputrc
 ```
 
 ## Git
