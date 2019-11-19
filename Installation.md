@@ -1,4 +1,13 @@
-1. Clone this repository into your user’s home directory
+Clone this repository into your user’s home directory.
+
+## Profile
+
+Create an alias of dotfizzles’ `.bash_profile`:
+
+```console
+# Navigate to your home directory:
+$ cd && ln -s dotfizzles/src/.bash_profile
+```
 
 ## Inputrc
 
