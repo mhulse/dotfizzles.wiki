@@ -4,6 +4,10 @@
 
 - [Installation instructions](https://brew.sh/)
 
+## Bash 4.x
+
+[Upgrade bash on OS X](../../mhulse.github.io/wiki/Upgrade-bash-on-OS-X)
+
 ## Git
 
 > Distributed version control system
