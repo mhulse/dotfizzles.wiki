@@ -6,7 +6,14 @@ To get `defaults write ...` working, restart your computer.
 
 ## Git
 
-Set your `name` and `email`:
+Create a `~/.gitconfig` file and add this:
+
+```
+[include]
+  path = ~/dotfizzles/src/.gitconfig
+```
+
+Next, set your `name` and `email`:
 
 ```console
 $ git config --global user.name "John Doe"
