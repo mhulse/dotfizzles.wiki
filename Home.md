@@ -7,3 +7,5 @@
 ## [[Shell completion]]
 
 ## [[Highlights]]
+
+## [[Snippets]]
