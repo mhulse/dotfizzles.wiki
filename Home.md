@@ -1,5 +1,3 @@
-## [[Installation]]
-
 ## [[Required dependencies]]
 
 ## [[Optional dependencies]]
